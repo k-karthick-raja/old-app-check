@@ -1,0 +1,18 @@
+{
+  "app_version": "1.0",
+  "requests": [
+    {
+      "name": "login",
+      "method": "POST",
+      "path": "/login",
+      "body": {"email": "asha@example.com", "password": "demo-only"},
+      "expect": {"token": "string", "user_id": "number"}
+    },
+    {
+      "name": "profile",
+      "method": "GET",
+      "path": "/profile",
+      "expect": {"user_id": "number", "name": "string", "email": "string"}
+    }
+  ]
+}
